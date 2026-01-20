@@ -3,7 +3,7 @@
   "displayName": "HTTP Status Code Helper",
   "description": "Quick sidebar reference for HTTP status codes with usage and copy support",
   "version": "0.0.1",
-  "publisher": "Ipsita2027",
+  "publisher": "IpsitaG22",
   "engines": {
     "vscode": "^1.108.1"
   },
